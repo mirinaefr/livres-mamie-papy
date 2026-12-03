@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://livres-mamie-papy.com/sitemap.xml
